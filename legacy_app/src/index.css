@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+html,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #333;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.app-header {
+  background-color: #e1e4e8;
+  color: #282c34;
+  padding: 1rem 2rem;
+  flex: 0 0 auto;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.app-header p {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.app-main {
+  flex: 1;
+  overflow: hidden;
+  background-color: #e1e4e8;
+}
+
+.playground-container {
+  display: flex;
+  height: 100%;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.pane-header {
+  background-color: #f0f0f0;
+  padding: 0.75rem 1rem;
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+  color: #555;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.run-button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.tab-button {
+  background: none;
+  border: none;
+  padding: 0.75rem 1rem;
+  font-weight: bold;
+  color: #666;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  flex: 1;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.tab-button:hover {
+  background-color: #eee;
+  color: #333;
+}
+
+.tab-button.active {
+  color: #28a745;
+  border-bottom: 2px solid #28a745;
+  background-color: #fff;
+}
+
+.run-button:hover {
+  background-color: #218838;
+}
+
+.editor-wrapper,
+.json-wrapper {
+  flex: 1;
+  overflow: auto;
+  position: relative;
+}
+
+.editor-wrapper {
+  background-color: #f5f5f5;
+}
+
+.json-wrapper {
+  padding: 1rem;
+}
+
+.error-banner {
+  background-color: #ffeef0;
+  color: #b31d28;
+  padding: 1rem;
+  border-left: 4px solid #b31d28;
+}
+
+.error-banner pre {
+  white-space: pre-wrap;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Prism overrides for cleaner look if needed */
+code[class*="language-"],
+pre[class*="language-"] {
+  text-shadow: none !important;
+}
